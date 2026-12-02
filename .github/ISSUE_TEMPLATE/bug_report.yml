@@ -1,0 +1,30 @@
+name: Reportar problema
+description: Algo no site está errado ou quebrado
+labels: ["bug"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o problema e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Abra a página...
+        2. Clique em...
+    validations:
+      required: true
+  - type: input
+    id: navegador
+    attributes:
+      label: Navegador e sistema
+      placeholder: Firefox 130 no Veredas Linux
+  - type: textarea
+    id: prints
+    attributes:
+      label: Prints
+      description: Arraste imagens para cá, se ajudar.
