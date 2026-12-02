@@ -1,0 +1,20 @@
+name: Sugerir melhoria
+description: Ideia de conteúdo, layout ou funcionalidade para o site
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que seria útil?
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribuição
+      options:
+        - label: Posso abrir um Pull Request com essa mudança

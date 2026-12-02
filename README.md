@@ -27,3 +27,11 @@ As ISOs são grandes demais para o Pages, então ficam no **GitHub Releases** (l
 ## Trocar as capturas de tela
 
 Os arquivos `assets/screens/plasma.svg` e `assets/screens/trinity.svg` são placeholders. Tire os prints em 16:9 (por exemplo 1280×720), salve como `plasma.png` e `trinity.png` e troque os `src` em `index.html`.
+
+## Contribuir
+
+Contribuições são bem-vindas! Leia o [CONTRIBUTING.md](CONTRIBUTING.md) e o [Código de Conduta](CODE_OF_CONDUCT.md). Toda mudança entra por Pull Request na `main` e passa pela revisão do mantenedor. Problemas de segurança: veja o [SECURITY.md](SECURITY.md).
+
+## Licença
+
+[MIT](LICENSE) © Robson Pedroso
