@@ -1,5 +1,5 @@
 // Endereço base das ISOs no GitHub Releases. Troque aqui se o repositório ou a tag mudarem.
-const RELEASE_BASE = 'https://github.com/robsonpedroso/veredas/releases/download/v1.00/';
+const RELEASE_BASE = 'https://github.com/robsonpedroso/veredas-os/releases/download/v1.00/';
 
 document.querySelectorAll('a[data-iso]').forEach((a) => {
   a.href = RELEASE_BASE + a.dataset.iso;

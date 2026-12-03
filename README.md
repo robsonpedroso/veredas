@@ -19,7 +19,7 @@ python -m http.server 8000
 
 As ISOs são grandes demais para o Pages, então ficam no **GitHub Releases** (limite de 2 GB por arquivo):
 
-1. No repositório `veredas`, crie a release com a tag `v1.00`.
+1. No repositório do sistema, [`robsonpedroso/veredas-os`](https://github.com/robsonpedroso/veredas-os) (pasta local `rkdxOsUbuntuVeredas`), crie a release com a tag `v1.00`.
 2. Anexe `veredas-1.00-amd64.iso` e `veredas-1.00-amd64-trinity.iso`, que estão em `rkdxOsUbuntuVeredas/out/`.
 3. Se o repositório ou a tag forem outros, troque `RELEASE_BASE` em `js/main.js` e os `href` em `index.html`.
 4. Em uma nova versão, atualize também os SHA256 na seção de download, usando os arquivos `out/*.sha256`.
